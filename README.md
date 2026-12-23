@@ -21,9 +21,10 @@ I'm newly working with AI — using different AI models and agents for building 
 
 | Site | Live link |
 | --- | --- |
-| 📡 AI Week Radar — AI update dashboard | https://isahakdev.github.io/ai-week-radar/
-- [Antigravity Mobile Guide — built by Claude Sonnet 5.6](https://isahakdev.github.io/antigravity-sonnet-guide/)
-- [Antigravity Mobile Guide — built by ChatGPT Free](https://isahakdev.github.io/antigravity-chatgpt-guide/) |
+| 🚗 Isahak Ali — 3D Portfolio (drive through my work) | https://isahakdev.github.io/isahak-ali-3d-portfolio/ |
+| 📡 AI Week Radar — AI update dashboard | https://isahakdev.github.io/ai-week-radar/ |
+| 🤖 Antigravity Mobile Guide — built by Claude Sonnet 5.6 | https://isahakdev.github.io/antigravity-sonnet-guide/ |
+| 🤖 Antigravity Mobile Guide — built by ChatGPT Free | https://isahakdev.github.io/antigravity-chatgpt-guide/ |
 | 🌼 From Seed to Flower — the path to success | https://isahakdev.github.io/sofolotar-pothe/ |
 | ✈️ Ghure Ashi Travel | https://isahakdev.github.io/ghure-ashi-travel/ |
 
