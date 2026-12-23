@@ -1,112 +1,44 @@
-<p align="center">
-  <img width="1983" height="793" alt="Isahak Ali - Aspiring Full Stack Developer" src="https://github.com/user-attachments/assets/bd6a96de-6e77-4695-a312-315d8787e2be" />
-</p>
+# আসসালামু আলাইকুম, আমি Isahak Ali 👋
 
-<h1 align="center">Hi 👋, I'm Isahak Ali</h1>
+**Web developer from Bangladesh 🇧🇩 — প্রতিদিন নতুন একটা ওয়েবসাইট বানাই, AI-এর সর্বশেষ আপডেট পর্যালোচনা করে।**
 
-<p align="center">
-  <strong>Aspiring Full Stack Developer</strong><br>
-  <em>Code • Learn • Build • Grow</em>
-</p>
+I build a brand-new, unique-type website every day with **React / Next.js**, based on a review of the latest AI updates around the world. Every site is premium, phone-first, and bilingual (বাংলা + English) with light/dark theme.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;Building+Real-World+Projects;Learning+Modern+Web+Technologies;Code+%E2%80%A2+Learn+%E2%80%A2+Build+%E2%80%A2+Grow" alt="Typing SVG" />
-</p>
+## 🤖 AI নিয়ে যা করি / What I do with AI
 
-<p align="center">
-  <a href="https://github.com/isahakdev">
-    <img src="https://komarev.com/ghpvc/?username=isahakdev&style=flat-square&color=3B82F6" alt="Profile Views" />
-  </a>
-  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-3B82F6?style=flat-square" alt="Status: Learning & Building" />
-</p>
+- প্রতিদিন বিশ্বের সর্বশেষ AI আপডেট পর্যালোচনা করি — নতুন মডেল, এজেন্ট, টুলস আর গবেষণা
+- সেই পর্যালোচনা থেকে প্রতিদিন আলাদা ধরনের ওয়েবসাইট বানাই ও লাইভ করি
+- AI কোডিং এজেন্ট দিয়ে কাজ করি — ফোন থেকেও এজেন্ট চালানো ও নজর রাখা
+- বাস্তববাদী কনটেন্ট: যাচাই করা তথ্য, সূত্রসহ; বাড়িয়ে বলা কথা নয়
 
-👨‍💻 About Me
+## 🌐 লাইভ ওয়েবসাইট / Live websites
 
-💻 Aspiring Full Stack Developer focused on modern web development
+| সাইট | লাইভ লিঙ্ক |
+| --- | --- |
+| 📡 AI সপ্তাহের রাডার — AI আপডেট ড্যাশবোর্ড | https://isahakdev.github.io/ai-week-radar/ |
+| 🌼 বীজ থেকে ফুল — সফলতার পথে | https://isahakdev.github.io/sofolotar-pothe/ |
+| ✈️ ঘুরে আসি ট্রাভেলস | https://isahakdev.github.io/ghure-ashi-travel/ |
 
-🌱 Currently strengthening my skills in JavaScript, TypeScript, React, Node.js, and Next.js
+## 🛠️ টেক / Tech
 
-🚀 Building real-world projects to improve my development and problem-solving skills
+`React` `Next.js` `TypeScript` `JavaScript` `HTML` `CSS` `GitHub Pages` `Figma` `Canva`
 
-🧩 Interested in clean, responsive, and user-friendly interfaces
+## 📌 এখন যা চলছে / Currently
 
-🤖 Exploring AI-Assisted Coding and modern developer workflows
+- প্রতিদিনের ওয়েবসাইট সিরিজ — প্রতিদিন নতুন রিপোজিটরি, নতুন ধরন
+- AI এজেন্ট ওয়ার্কফ্লো নিয়ে পরীক্ষা-নিরীক্ষা
 
-📚 Always learning and experimenting with new technologies
+> সফলতা আসার আগে কিছু ব্যর্থতা থাকবেই — বীজ থেকে ফুল হওয়ার যাত্রা চলছেই 🌱
 
-🎯 Goal: Become a professional Full Stack Developer
+## 🧠 AI মডেল নিয়ে কাজ / Working with AI models
 
-🛠️ Technology Stack
+নতুন করে AI দিয়ে কাজ করছি — বিভিন্ন AI মডেল ও এজেন্ট ব্যবহার করে ওয়েবসাইট বানানো, ডিজাইন, কনটেন্ট আর অটোমেশনের কাজ করছি, আর প্রতিদিন শিখছি কোন মডেল কোন কাজে ভালো।
 
-🌐 Frontend
+I'm newly working with AI — using different AI models and agents for building websites, design, content and automation, and learning every day which model fits which job.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" alt="HTML CSS JavaScript TypeScript React Next.js" />
-</p>
+`Muse` `Gemini` `Antigravity` `Claude` `ChatGPT` `AI Agents`
 
-⚙️ Backend & Database
+## 🔗 যোগাযোগ / Connect
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python,mongodb" alt="Node.js Python MongoDB" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/BetterAuth-111827?style=flat-square&logoColor=white" alt="BetterAuth" />
-  <img src="https://img.shields.io/badge/Mongoose-800000?style=flat-square&logoColor=white" alt="Mongoose" />
-</p>
-
-🧰 Tools & Workflow
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git GitHub VS Code Figma" />
-</p>
-
-🚀 Featured Projects
-
-<p align="left">
-  <a href="https://github.com/isahakdev?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View My Repositories" />
-  </a>
-</p>
-
-More projects are coming as I continue learning, building, and improving.
-
-🎯 Current Focus
-
-HTML & CSS
-     ↓
-JavaScript
-     ↓
-TypeScript
-     ↓
-React & Next.js
-
-
-
-
-🤝 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/isahakdev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/md-isahak-ali/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/md_isahakali03">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="mailto:mdisahakali354@gmail.com">
-    <img src="https://img.shields.io/badge/Email-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  📍 Dinajpur, Bangladesh
-</p>
-
-<h3 align="center">💡 Code • Learn • Build • Grow</h3>
-
-<p align="center">
-  <i>Thanks for visiting my profile! ⭐</i>
-</p>
+- X: [@md_isahakali03](https://x.com/md_isahakali03)
+- LinkedIn: [md-isahak-ali](https://www.linkedin.com/in/md-isahak-ali)
