@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E9F9A&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Isahak+Ali+%F0%9F%91%8B;Web+Developer+%E2%80%A2+AI+Builder;Building+modern+websites+with+AI;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript" alt="Isahak Ali — Web Developer and AI Builder" />
+
+<marquee behavior="scroll" direction="left" scrollamount="6"><strong>🚀 Building modern websites with AI &nbsp;•&nbsp; 🤖 AI Models &amp; Agents &nbsp;•&nbsp; ⚛️ React / Next.js / TypeScript &nbsp;•&nbsp; 📱 Premium, phone-first design &nbsp;•&nbsp; 🌐 English + Bengali &nbsp;•&nbsp; 🎨 Figma &amp; Canva &nbsp;•&nbsp; 🇧🇩 Dinajpur, Bangladesh &nbsp;•&nbsp;</strong></marquee>
+
+</div>
+
 # Hi, I'm Isahak Ali 👋
 
 **Web developer from Bangladesh 🇧🇩 — I build a new website every day, based on a review of the latest AI updates around the world.**
@@ -21,7 +29,10 @@ I'm newly working with AI — using different AI models and agents for building 
 
 | Site | Live link |
 | --- | --- |
-| 🚗 Isahak Ali — 3D Portfolio (drive through my work) | https://isahakdev.github.io/isahak-ali-3d-portfolio/ |
+| 🚗 Isahak Ali — 3D Portfolio (drive through my work) | https://isahak-ali-portfolio.netlify.app/ |
+| 🚗 3D Portfolio (GitHub Pages mirror) | https://isahakdev.github.io/isahak-ali-3d-portfolio/ |
+| 🌿 Amazon Untold — unknown stories of the rainforest | https://isahakdev.github.io/amazon-untold/ |
+| 🌿 Amazon Untold (WordPress) | https://amazonuntoldisahak.wordpress.com/ |
 | 📡 AI Week Radar — AI update dashboard | https://isahakdev.github.io/ai-week-radar/ |
 | 🤖 Antigravity Mobile Guide — built by Claude Sonnet 5.6 | https://isahakdev.github.io/antigravity-sonnet-guide/ |
 | 🤖 Antigravity Mobile Guide — built by ChatGPT Free | https://isahakdev.github.io/antigravity-chatgpt-guide/ |
@@ -44,3 +55,5 @@ I'm newly working with AI — using different AI models and agents for building 
 - Facebook: [mdisahakali03](https://www.facebook.com/mdisahakali03)
 
 > Before success comes, there will be some failures — the journey from seed to flower goes on 🌱
+
+<marquee behavior="scroll" direction="right" scrollamount="5"><em>✨ Open to building modern, premium, phone-first websites with AI — let's connect on LinkedIn ✨</em></marquee>
