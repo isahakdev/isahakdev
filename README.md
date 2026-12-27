@@ -27,21 +27,42 @@ I'm newly working with AI — using different AI models and agents for building 
 
 ## 🌐 Live websites
 
+### Portfolio and studios
+
 | Site | Live link |
 | --- | --- |
-| 🚗 Isahak Ali — 3D Portfolio (drive through my work) | https://isahak-ali-portfolio.netlify.app/ |
-| 🚗 3D Portfolio (GitHub Pages mirror) | https://isahakdev.github.io/isahak-ali-3d-portfolio/ |
-| 🌿 Amazon Untold — unknown stories of the rainforest | https://isahakdev.github.io/amazon-untold/ |
-| 🌿 Amazon Untold (WordPress) | https://amazonuntoldisahak.wordpress.com/ |
-| 📡 AI Week Radar — AI update dashboard | https://isahakdev.github.io/ai-week-radar/ |
-| 🤖 Antigravity Mobile Guide — built by Claude Sonnet 5.6 | https://isahakdev.github.io/antigravity-sonnet-guide/ |
-| 🤖 Antigravity Mobile Guide — built by ChatGPT Free | https://isahakdev.github.io/antigravity-chatgpt-guide/ |
-| 🌼 From Seed to Flower — the path to success | https://isahakdev.github.io/sofolotar-pothe/ |
-| ✈️ Ghure Ashi Travel | https://isahakdev.github.io/ghure-ashi-travel/ |
+| AXORA — Digital Engineering Studio | https://isahakdev.github.io/axora/ |
+| ORVIA — Brand Growth Studio | https://isahakdev.github.io/orvia/ |
+| Isahak Ali — Portfolio | https://isahakdev.github.io/isahak-ali-portfolio/ |
+| Isahak Ali — 3D Portfolio | https://isahak-ali-portfolio.netlify.app/ |
+| 3D Portfolio (GitHub Pages mirror) | https://isahakdev.github.io/isahak-ali-3d-portfolio/ |
+
+### Business and e-commerce
+
+| Site | Live link |
+| --- | --- |
+| NovaTech BD — electronics store | https://isahakdev.github.io/novatech-bd/ |
+| ElectroHub — electronics store | https://isahakdev.github.io/electrohub-bd/ |
+| VeloBangla — bicycle store | https://isahakdev.github.io/velobangla-bicycle/ |
+
+### AI, guides and stories
+
+| Site | Live link |
+| --- | --- |
+| AI Accountability Court — AI liability and accountability | https://isahakdev.github.io/ai-accountability-court/ |
+| AI Model Arena — Race and Cost Lab | https://isahakdev.github.io/ai-model-arena/ |
+| AI Control Room — AI safety explainer | https://isahakdev.github.io/ai-control-room/ |
+| Amazon Untold — unknown stories of the rainforest | https://isahakdev.github.io/amazon-untold/ |
+| Amazon Untold (WordPress) | https://amazonuntoldisahak.wordpress.com/ |
+| AI Week Radar — AI update dashboard | https://isahakdev.github.io/ai-week-radar/ |
+| Antigravity Mobile Guide — built by Claude Sonnet 5.6 | https://isahakdev.github.io/antigravity-sonnet-guide/ |
+| Antigravity Mobile Guide — built by ChatGPT Free | https://isahakdev.github.io/antigravity-chatgpt-guide/ |
+| From Seed to Flower — the path to success | https://isahakdev.github.io/sofolotar-pothe/ |
+| Ghure Ashi Travel | https://isahakdev.github.io/ghure-ashi-travel/ |
 
 ## 🛠️ Tech
 
-`React` `Next.js` `TypeScript` `JavaScript` `HTML` `CSS` `GitHub Pages` `Figma` `Canva`
+`React` `Next.js` `TypeScript` `JavaScript` `Python` `MongoDB` `CSS` `GitHub Pages` `Figma` `Canva`
 
 ## 📌 Currently
 
