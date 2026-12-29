@@ -81,6 +81,14 @@ I am newly working with AI models and agents, and I actively explore which model
 - Building realistic, source-based content — verified facts, no exaggeration
 - Testing AI agent workflows for real website delivery
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isahakdev/isahakdev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isahakdev/isahakdev/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/isahakdev/isahakdev/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Connect
 
 - **Portfolio:** https://isahak-ali-dev.netlify.app/
