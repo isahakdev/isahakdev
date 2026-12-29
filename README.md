@@ -94,11 +94,3 @@ I am newly working with AI models and agents, and I actively explore which model
 **Open to building modern, premium, phone-first websites with AI.**
 
 </div>
-
-## Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isahakdev/isahakdev/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isahakdev/isahakdev/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/isahakdev/isahakdev/output/github-contribution-grid-snake.svg" />
-</picture>
