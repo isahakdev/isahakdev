@@ -20,6 +20,8 @@ I am newly working with AI models and agents, and I actively explore which model
 
 | Project | What it is | Live |
 | --- | --- | --- |
+| **AI January Launchpad** | January 2027 AI deadline countdown and migration planner | [Visit](https://isahakdev.github.io/ai-january-launchpad/) |
+| **AI Edge Lab** | Pocket intelligence workshop — AI moving onto the phone itself | [Visit](https://isahakdev.github.io/ai-edge-lab/) |
 | **Ghost Motion Photo Maker** | Upload a photo, get a cinematic long-exposure ghost motion image in the browser | [Visit](https://isahakdev.github.io/ghost-motion-photo-maker/) |
 | **AI Trust Playbook** | Interactive field manual for building trustworthy AI | [Visit](https://isahakdev.github.io/ai-trust-playbook/) |
 | **AI Signal Museum** | The latest AI updates presented as museum exhibits | [Visit](https://isahakdev.github.io/ai-signal-museum/) |
