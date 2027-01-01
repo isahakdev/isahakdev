@@ -20,6 +20,7 @@ I am newly working with AI models and agents, and I actively explore which model
 
 | Project | What it is | Live |
 | --- | --- | --- |
+| **AI Frequency 2027** | Tune into the new year of AI — a radio tuner where every station is a real story from 1 January 2027, with claims labelled, playlist and reality check (React, Next.js, TypeScript) | [Visit](https://isahakdev.github.io/ai-frequency-2027/) |
 | **Bangladesh Explorer** | Explore Bangladesh place by place — real photos with long details, trip planner, map and quiz (React, Next.js, TypeScript, Tailwind) | [Visit](https://isahakdev.github.io/bangladesh-explorer/) |
 | **AI January Launchpad** | January 2027 AI deadline countdown and migration planner | [Visit](https://isahakdev.github.io/ai-january-launchpad/) |
 | **AI Edge Lab** | Pocket intelligence workshop — AI moving onto the phone itself | [Visit](https://isahakdev.github.io/ai-edge-lab/) |
