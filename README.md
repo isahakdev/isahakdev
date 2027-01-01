@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="mia-logo.svg" width="120" alt="Md Isahak Ali logo" />
+
+</div>
+
+<div align="center">
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E9F9A&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Isahak+Ali;Web+Developer+%E2%80%A2+AI+Builder;Building+modern+websites+with+AI;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript" alt="Isahak Ali — Web Developer and AI Builder" />
 
 **Web Developer · Dinajpur, Bangladesh**
