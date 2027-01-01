@@ -20,7 +20,7 @@ I am newly working with AI models and agents, and I actively explore which model
 
 | Project | What it is | Live |
 | --- | --- | --- |
-| **Isahak Ali Motion Intro** | Cinematic motion-design personal intro — real iris photography with WebGL, Canvas and Web Audio sound design, in English and Bengali (JavaScript) | [Visit](https://isahakdev.github.io/isahak-ali-motion-intro/) · [Repo](https://github.com/isahakdev/isahak-ali-motion-intro) |
+| **Velvet Pour** | Iced-coffee website concept — swipe to pour the next flavour as a liquid flood carries the page through Orange Espresso, Mango, Strawberry and Iced Pearl Coffee, with scroll-linked menu, English/Bengali and light/dark (HTML, CSS, JavaScript) | [Visit](https://isahakdev.github.io/velvet-pour/) · [Repo](https://github.com/isahakdev/velvet-pour) |
 | **Bangladesh Calendar 2027** | Bangla, Gregorian and Hijri dates in equal Bengali and English — realistic 3D solar system with Universe zoom-out, Tonight's Sky, eclipses and meteor showers, 2027 Bangladesh holidays, date converter, months, seasons and expected Ramadan and Eid dates (JavaScript, Canvas 3D, Intl, localStorage) | [Visit](https://isahakdev.github.io/bangladesh-calendar-2027/) · [Repo](https://github.com/isahakdev/bangladesh-calendar-2027) |
 | **AI Frequency 2027** | Tune into the new year of AI — a radio tuner where every station is a real story from 1 January 2027, with claims labelled, playlist and reality check (React, Next.js, TypeScript) | [Visit](https://isahakdev.github.io/ai-frequency-2027/) |
 | **Bangladesh Explorer** | Explore Bangladesh place by place — real photos with long details, trip planner, map and quiz (React, Next.js, TypeScript, Tailwind) | [Visit](https://isahakdev.github.io/bangladesh-explorer/) |
