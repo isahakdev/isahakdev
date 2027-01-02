@@ -1,11 +1,5 @@
 <div align="center">
 
-<img src="mia-logo.svg" width="120" alt="Md Isahak Ali logo" />
-
-</div>
-
-<div align="center">
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E9F9A&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Isahak+Ali;Web+Developer+%E2%80%A2+AI+Builder;Building+modern+websites+with+AI;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript" alt="Isahak Ali — Web Developer and AI Builder" />
 
 **Web Developer · Dinajpur, Bangladesh**
@@ -26,6 +20,7 @@ I am newly working with AI models and agents, and I actively explore which model
 
 | Project | What it is | Live |
 | --- | --- | --- |
+| **AI Observatory 2027** | Tonight's sky, mapped in models — interactive night-sky briefing where every star is a latest AI update, with telescope zoom, constellation filters and a reality check separating company claims from verified facts (React, Next.js, TypeScript) | [Visit](https://isahakdev.github.io/ai-observatory-2027/) · [Repo](https://github.com/isahakdev/ai-observatory-2027) |
 | **Velvet Pour** | Iced-coffee website concept — swipe to pour the next flavour as a liquid flood carries the page through Orange Espresso, Mango, Strawberry and Iced Pearl Coffee, with scroll-linked menu, English/Bengali and light/dark (HTML, CSS, JavaScript) | [Visit](https://isahakdev.github.io/velvet-pour/) · [Repo](https://github.com/isahakdev/velvet-pour) |
 | **Bangladesh Calendar 2027** | Bangla, Gregorian and Hijri dates in equal Bengali and English — realistic 3D solar system with Universe zoom-out, Tonight's Sky, eclipses and meteor showers, 2027 Bangladesh holidays, date converter, months, seasons and expected Ramadan and Eid dates (JavaScript, Canvas 3D, Intl, localStorage) | [Visit](https://isahakdev.github.io/bangladesh-calendar-2027/) · [Repo](https://github.com/isahakdev/bangladesh-calendar-2027) |
 | **AI Frequency 2027** | Tune into the new year of AI — a radio tuner where every station is a real story from 1 January 2027, with claims labelled, playlist and reality check (React, Next.js, TypeScript) | [Visit](https://isahakdev.github.io/ai-frequency-2027/) |
